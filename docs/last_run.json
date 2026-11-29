@@ -1,35 +1,23 @@
 {
- "at": "2026-11-28T22:21:44.748518+00:00",
+ "at": "2026-11-29T14:57:34.163958+00:00",
  "sources": [
-  "| Reed | \u2705 checked | 331 |",
-  "| Adzuna | \u2705 checked | 168 |",
-  "| Jooble | \u2705 checked | 332 |",
-  "| Company career pages | \u2705 checked | 750 |"
+  "| Reed | \u2705 checked | 332 |",
+  "| Adzuna | \u2705 checked | 163 |",
+  "| Jooble | \u2705 checked | 331 |",
+  "| Company career pages | \u2705 checked | 788 |"
  ],
- "found": 1581,
+ "found": 1614,
  "kept": 17,
  "new": 0,
  "filtered_out": {
-  "not an internship": 1067,
+  "not an internship": 1102,
   "wrong level or field": 79,
-  "not IT or cyber": 63,
+  "not IT or cyber": 61,
   "advert says": 1
  },
  "warnings": [
   "greenhouse:truelayer failed: HTTPSConnectionPool(host='boards-api.eu.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/truelayer/jobs?\u2026 (Caused by NameResolutionError(\"HTTPSConnection(host='boards-api.eu.greenhouse.io', port=443): Failed to resolve 'boards-api.eu.greenhouse.io' ([",
-  "lever:mistral failed: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/mistral?\u2026",
-  "workday ms advert failed: 429 Client Error: Too Many Requests for url: https://ms.wd5.myworkdayjobs.com/wday/cxs/ms/External/job/Sandy-Utah-United-States-of-America/Overnight-Non-Dollar-Fixed-Income-Sales---Trading-Analyst-Associate_PT-JR047133",
-  "workday ms advert failed: 429 Client Error: Too Many Requests for url: https://ms.wd5.myworkdayjobs.com/wday/cxs/ms/External/job/Sandy-Utah-United-States-of-America/Overnight-Non-Dollar-Fixed-Income-Sales---Trading-Associate-Vice-President_PT-JR047136-1",
-  "workday ms advert failed: 429 Client Error: Too Many Requests for url: https://ms.wd5.myworkdayjobs.com/wday/cxs/ms/External/job/Sandy-Utah-United-States-of-America/Overnight-Non-Dollar-Fixed-Income-Sales---Trading-Associate-Vice-President_PT-JR047135-1",
-  "workday ms advert failed: 429 Client Error: Too Many Requests for url: https://ms.wd5.myworkdayjobs.com/wday/cxs/ms/External/job/Sandy-Utah-United-States-of-America/Overnight-Non-Dollar-Fixed-Income-Sales---Trading-Analyst-Associate_PT-JR047134",
-  "workday ms advert failed: 429 Client Error: Too Many Requests for url: https://ms.wd5.myworkdayjobs.com/wday/cxs/ms/External/job/London-United-Kingdom/Senior-HR-Business-Partner--Vice-President----Institutional-Equities---Research_PT-JR045166",
-  "workday ms advert failed: 429 Client Error: Too Many Requests for url: https://ms.wd5.myworkdayjobs.com/wday/cxs/ms/External/job/Purchase-New-York-United-States-of-America/WM-Administration---Strategy--Vice-President_PT-JR045235-1",
-  "workday:mastercard.wd1.myworkdayjobs.com/mastercard/CorporateCareers failed: 429 Client Error: Too Many Requests for url: https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers/jobs",
-  "workday:lseg.wd3.myworkdayjobs.com/lseg/Careers failed: 429 Client Error: Too Many Requests for url: https://lseg.wd3.myworkdayjobs.com/wday/cxs/lseg/Careers/jobs",
-  "workday:spgi.wd5.myworkdayjobs.com/spgi/SPGI_Careers failed: 429 Client Error: Too Many Requests for url: https://spgi.wd5.myworkdayjobs.com/wday/cxs/spgi/SPGI_Careers/jobs",
-  "workday:crowdstrike.wd5.myworkdayjobs.com/crowdstrike/crowdstrikecareers failed: 429 Client Error: Too Many Requests for url: https://crowdstrike.wd5.myworkdayjobs.com/wday/cxs/crowdstrike/crowdstrikecareers/jobs",
-  "workday:mmc.wd1.myworkdayjobs.com/mmc/MMC failed: 429 Client Error: Too Many Requests for url: https://mmc.wd1.myworkdayjobs.com/wday/cxs/mmc/MMC/jobs",
-  "workday:gsk.wd5.myworkdayjobs.com/gsk/GSKCareers failed: 429 Client Error: Too Many Requests for url: https://gsk.wd5.myworkdayjobs.com/wday/cxs/gsk/GSKCareers/jobs"
+  "lever:mistral failed: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/mistral?\u2026"
  ],
  "alerts_on": true,
  "boards": {
@@ -67,18 +55,18 @@
   "ashby:wayve": 52,
   "ashby:ramp": 8,
   "ashby:lovable": 30,
-  "workday:ms.wd5.myworkdayjobs.com/ms/External": 1,
-  "workday:mastercard.wd1.myworkdayjobs.com/mastercard/CorporateCareers": "failed",
-  "workday:lseg.wd3.myworkdayjobs.com/lseg/Careers": "failed",
-  "workday:spgi.wd5.myworkdayjobs.com/spgi/SPGI_Careers": "failed",
-  "workday:crowdstrike.wd5.myworkdayjobs.com/crowdstrike/crowdstrikecareers": "failed",
-  "workday:mmc.wd1.myworkdayjobs.com/mmc/MMC": "failed",
-  "workday:gsk.wd5.myworkdayjobs.com/gsk/GSKCareers": "failed",
+  "workday:ms.wd5.myworkdayjobs.com/ms/External": 2,
+  "workday:mastercard.wd1.myworkdayjobs.com/mastercard/CorporateCareers": 2,
+  "workday:lseg.wd3.myworkdayjobs.com/lseg/Careers": 15,
+  "workday:spgi.wd5.myworkdayjobs.com/spgi/SPGI_Careers": 10,
+  "workday:crowdstrike.wd5.myworkdayjobs.com/crowdstrike/crowdstrikecareers": 0,
+  "workday:mmc.wd1.myworkdayjobs.com/mmc/MMC": 6,
+  "workday:gsk.wd5.myworkdayjobs.com/gsk/GSKCareers": 6,
   "radancy:search.jobs.barclays": 11,
   "radancy:jobs.citi.com": 5,
   "radancy:careers.blackrock.com": 14,
   "radancy:careers.astrazeneca.com": 1,
-  "amazon:amazon": 12
+  "amazon:amazon": 10
  },
  "sample_rejected_titles": [
   " AWS Commercial Sales Internship",
@@ -101,7 +89,6 @@
   "2027 Software Dev Engineer Intern (Embedded Systems) - UK",
   "2027 Spring Insight Week - Corporate Finance",
   "2027 Summer Internship - Postgraduate (London)",
-  "2027 Summer Internship - Risk (London)",
   "2027 Summer Internship Program - EMEA London, England 06/30/2026",
   "2027 Summer Internship Program - Integration Analyst Intern",
   "2027 Underwriting Summer Internship - Lex London US Casualty Construction",
@@ -120,6 +107,7 @@
   "AI Researcher",
   "AI Researcher, LLMs",
   "AI Response Reviewer - English (Remote)",
+  "AI Sales Analyst",
   "AI Solutions Architect"
  ]
 }
