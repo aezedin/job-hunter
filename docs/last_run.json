@@ -1,18 +1,18 @@
 {
- "at": "2026-11-29T14:57:34.163958+00:00",
+ "at": "2026-11-29T22:28:18.245687+00:00",
  "sources": [
   "| Reed | \u2705 checked | 332 |",
   "| Adzuna | \u2705 checked | 163 |",
-  "| Jooble | \u2705 checked | 331 |",
-  "| Company career pages | \u2705 checked | 788 |"
+  "| Jooble | \u2705 checked | 337 |",
+  "| Company career pages | \u2705 checked | 789 |"
  ],
- "found": 1614,
+ "found": 1621,
  "kept": 17,
  "new": 0,
  "filtered_out": {
-  "not an internship": 1102,
-  "wrong level or field": 79,
-  "not IT or cyber": 61,
+  "not an internship": 1106,
+  "wrong level or field": 80,
+  "not IT or cyber": 62,
   "advert says": 1
  },
  "warnings": [
@@ -50,7 +50,7 @@
   "lever:mistral": "failed",
   "ashby:snyk": 7,
   "ashby:synthesia": 12,
-  "ashby:elevenlabs": 44,
+  "ashby:elevenlabs": 43,
   "ashby:multiverse": 21,
   "ashby:wayve": 52,
   "ashby:ramp": 8,
@@ -66,7 +66,7 @@
   "radancy:jobs.citi.com": 5,
   "radancy:careers.blackrock.com": 14,
   "radancy:careers.astrazeneca.com": 1,
-  "amazon:amazon": 10
+  "amazon:amazon": 12
  },
  "sample_rejected_titles": [
   " AWS Commercial Sales Internship",
