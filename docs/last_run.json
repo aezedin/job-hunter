@@ -1,16 +1,16 @@
 {
- "at": "2026-12-05T15:07:28.975050+00:00",
+ "at": "2026-12-05T22:36:32.470816+00:00",
  "sources": [
   "| Reed | \u2705 checked | 333 |",
   "| Adzuna | \u2705 checked | 159 |",
-  "| Jooble | \u2705 checked | 315 |",
+  "| Jooble | \u2705 checked | 322 |",
   "| Company career pages | \u2705 checked | 763 |"
  ],
- "found": 1570,
+ "found": 1577,
  "kept": 9,
  "new": 0,
  "filtered_out": {
-  "not an internship": 1090,
+  "not an internship": 1095,
   "wrong level or field": 79,
   "not IT or cyber": 47,
   "advert says": 1
@@ -18,7 +18,9 @@
  "warnings": [
   "greenhouse:truelayer failed: HTTPSConnectionPool(host='boards-api.eu.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/truelayer/jobs?\u2026 (Caused by NameResolutionError(\"HTTPSConnection(host='boards-api.eu.greenhouse.io', port=443): Failed to resolve 'boards-api.eu.greenhouse.io' ([",
   "lever:kraken failed: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/kraken?\u2026",
-  "lever:mistral failed: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/mistral?\u2026"
+  "lever:mistral failed: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/mistral?\u2026",
+  "workday gsk advert failed: 429 Client Error: Too Many Requests for url: https://gsk.wd5.myworkdayjobs.com/wday/cxs/gsk/GSKCareers/job/Bengaluru-Luxor-North-Tower/Director---Security-Architecture---Solutions-Engineering---Shared-engineering-build-function_450117-1",
+  "workday gsk advert failed: 429 Client Error: Too Many Requests for url: https://gsk.wd5.myworkdayjobs.com/wday/cxs/gsk/GSKCareers/job/UK--London--New-Oxford-Street/Director--Forward-Deployed-Engineer_449697-1"
  ],
  "alerts_on": true,
  "boards": {
@@ -62,12 +64,12 @@
   "workday:spgi.wd5.myworkdayjobs.com/spgi/SPGI_Careers": 9,
   "workday:crowdstrike.wd5.myworkdayjobs.com/crowdstrike/crowdstrikecareers": 0,
   "workday:mmc.wd1.myworkdayjobs.com/mmc/MMC": 3,
-  "workday:gsk.wd5.myworkdayjobs.com/gsk/GSKCareers": 4,
+  "workday:gsk.wd5.myworkdayjobs.com/gsk/GSKCareers": 2,
   "radancy:search.jobs.barclays": 12,
   "radancy:jobs.citi.com": 5,
   "radancy:careers.blackrock.com": 14,
   "radancy:careers.astrazeneca.com": 2,
-  "amazon:amazon": 11
+  "amazon:amazon": 13
  },
  "sample_rejected_titles": [
   " AWS Commercial Sales Internship",
@@ -75,8 +77,11 @@
   " Product Manager, Discovery ",
   " Senior Technical Support Engineer ",
   "'27 Summer Analyst (Undergrad) \u2013 Real Estate Investments",
+  "(Air Evac Lifeteam) Pilot Positions - USA",
+  "(Air Evac) HAA Pilot Positions - USA",
+  "(Air Evac) Pilot Positions - USA",
+  "(GMR) HAA Pilots - USA",
   "(Physical) Security Specialist Intern - 2027 Internship, DC Security",
-  "(USA) GM Coach (Non-Complex) - WM, Management",
   "12 Month - Business Intelligence Intern ",
   "1:1 Pastoral Support Worker",
   "2027 Client and Product Graduate Rotational Program - EMEA London, England 06/30/2026",
@@ -106,9 +111,6 @@
   "AI Response Reviewer - English (Remote)",
   "AI Solutions Architect",
   "AI Technology PhD Research Internship",
-  "AI Trainer - English Speaker (Remote)",
-  "ASST STORE MGR - 20 and older only - in MOUNT VERNON KY S21985",
-  "Academy Recruiter, EMEA",
-  "Account Development Representative"
+  "AI Trainer - English Speaker (Remote)"
  ]
 }
