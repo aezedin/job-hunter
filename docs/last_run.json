@@ -1,26 +1,24 @@
 {
- "at": "2026-12-05T22:36:32.470816+00:00",
+ "at": "2026-12-06T15:07:23.211862+00:00",
  "sources": [
-  "| Reed | \u2705 checked | 333 |",
-  "| Adzuna | \u2705 checked | 159 |",
-  "| Jooble | \u2705 checked | 322 |",
+  "| Reed | \u2705 checked | 335 |",
+  "| Adzuna | \u2705 checked | 157 |",
+  "| Jooble | \u2705 checked | 323 |",
   "| Company career pages | \u2705 checked | 763 |"
  ],
- "found": 1577,
- "kept": 9,
+ "found": 1578,
+ "kept": 8,
  "new": 0,
  "filtered_out": {
-  "not an internship": 1095,
-  "wrong level or field": 79,
-  "not IT or cyber": 47,
+  "not an internship": 1089,
+  "wrong level or field": 81,
+  "not IT or cyber": 48,
   "advert says": 1
  },
  "warnings": [
   "greenhouse:truelayer failed: HTTPSConnectionPool(host='boards-api.eu.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/truelayer/jobs?\u2026 (Caused by NameResolutionError(\"HTTPSConnection(host='boards-api.eu.greenhouse.io', port=443): Failed to resolve 'boards-api.eu.greenhouse.io' ([",
   "lever:kraken failed: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/kraken?\u2026",
-  "lever:mistral failed: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/mistral?\u2026",
-  "workday gsk advert failed: 429 Client Error: Too Many Requests for url: https://gsk.wd5.myworkdayjobs.com/wday/cxs/gsk/GSKCareers/job/Bengaluru-Luxor-North-Tower/Director---Security-Architecture---Solutions-Engineering---Shared-engineering-build-function_450117-1",
-  "workday gsk advert failed: 429 Client Error: Too Many Requests for url: https://gsk.wd5.myworkdayjobs.com/wday/cxs/gsk/GSKCareers/job/UK--London--New-Oxford-Street/Director--Forward-Deployed-Engineer_449697-1"
+  "lever:mistral failed: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/mistral?\u2026"
  ],
  "alerts_on": true,
  "boards": {
@@ -57,14 +55,14 @@
   "ashby:multiverse": 19,
   "ashby:wayve": 49,
   "ashby:ramp": 10,
-  "ashby:lovable": 29,
+  "ashby:lovable": 28,
   "workday:ms.wd5.myworkdayjobs.com/ms/External": 3,
   "workday:mastercard.wd1.myworkdayjobs.com/mastercard/CorporateCareers": 0,
   "workday:lseg.wd3.myworkdayjobs.com/lseg/Careers": 13,
   "workday:spgi.wd5.myworkdayjobs.com/spgi/SPGI_Careers": 9,
   "workday:crowdstrike.wd5.myworkdayjobs.com/crowdstrike/crowdstrikecareers": 0,
   "workday:mmc.wd1.myworkdayjobs.com/mmc/MMC": 3,
-  "workday:gsk.wd5.myworkdayjobs.com/gsk/GSKCareers": 2,
+  "workday:gsk.wd5.myworkdayjobs.com/gsk/GSKCareers": 3,
   "radancy:search.jobs.barclays": 12,
   "radancy:jobs.citi.com": 5,
   "radancy:careers.blackrock.com": 14,
@@ -96,7 +94,9 @@
   "2027 Quantitative Masters Internship Programme - Investments - Quantitative Investing - London London, England 12/05/2026",
   "2027 Software Dev Engineer Intern (Embedded Systems) - UK",
   "2027 Summer Intern - Account Analyst, London - PIMCO",
+  "2027 Summer Internship July to Dec (6 Months) - Data Science & Marketing Effectiveness, London",
   "2027 Summer Internship Program - EMEA London, England 06/30/2026",
+  "2027 Summer Internship, Research Scientist - PhD, Personalization (London)",
   "2027 Technology Professional Degree Apprenticeship Programme (London)",
   "2027 Wealth Management (Transformation) Internship Programme",
   "ACSU Peer Support Specialist",
@@ -109,8 +109,6 @@
   "AI Researcher",
   "AI Researcher, LLMs",
   "AI Response Reviewer - English (Remote)",
-  "AI Solutions Architect",
-  "AI Technology PhD Research Internship",
-  "AI Trainer - English Speaker (Remote)"
+  "AI Solutions Architect"
  ]
 }
