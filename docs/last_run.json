@@ -1,16 +1,16 @@
 {
- "at": "2026-12-06T15:07:23.211862+00:00",
+ "at": "2026-12-06T22:38:13.178348+00:00",
  "sources": [
   "| Reed | \u2705 checked | 335 |",
-  "| Adzuna | \u2705 checked | 157 |",
-  "| Jooble | \u2705 checked | 323 |",
-  "| Company career pages | \u2705 checked | 763 |"
+  "| Adzuna | \u2705 checked | 156 |",
+  "| Jooble | \u2705 checked | 321 |",
+  "| Company career pages | \u2705 checked | 765 |"
  ],
- "found": 1578,
+ "found": 1577,
  "kept": 8,
  "new": 0,
  "filtered_out": {
-  "not an internship": 1089,
+  "not an internship": 1088,
   "wrong level or field": 81,
   "not IT or cyber": 48,
   "advert says": 1
@@ -62,7 +62,7 @@
   "workday:spgi.wd5.myworkdayjobs.com/spgi/SPGI_Careers": 9,
   "workday:crowdstrike.wd5.myworkdayjobs.com/crowdstrike/crowdstrikecareers": 0,
   "workday:mmc.wd1.myworkdayjobs.com/mmc/MMC": 3,
-  "workday:gsk.wd5.myworkdayjobs.com/gsk/GSKCareers": 3,
+  "workday:gsk.wd5.myworkdayjobs.com/gsk/GSKCareers": 5,
   "radancy:search.jobs.barclays": 12,
   "radancy:jobs.citi.com": 5,
   "radancy:careers.blackrock.com": 14,
@@ -75,10 +75,6 @@
   " Product Manager, Discovery ",
   " Senior Technical Support Engineer ",
   "'27 Summer Analyst (Undergrad) \u2013 Real Estate Investments",
-  "(Air Evac Lifeteam) Pilot Positions - USA",
-  "(Air Evac) HAA Pilot Positions - USA",
-  "(Air Evac) Pilot Positions - USA",
-  "(GMR) HAA Pilots - USA",
   "(Physical) Security Specialist Intern - 2027 Internship, DC Security",
   "12 Month - Business Intelligence Intern ",
   "1:1 Pastoral Support Worker",
@@ -109,6 +105,10 @@
   "AI Researcher",
   "AI Researcher, LLMs",
   "AI Response Reviewer - English (Remote)",
-  "AI Solutions Architect"
+  "AI Solutions Architect",
+  "AI Technology PhD Research Internship",
+  "AI Trainer - English Speaker (Remote)",
+  "Academy Recruiter, EMEA",
+  "Account Development Representative"
  ]
 }
