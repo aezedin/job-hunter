@@ -1,18 +1,18 @@
 {
- "at": "2026-12-08T20:00:16.739188+00:00",
+ "at": "2026-12-09T04:38:59.780832+00:00",
  "sources": [
-  "| Reed | \u2705 checked | 335 |",
-  "| Adzuna | \u2705 checked | 148 |",
-  "| Jooble | \u2705 checked | 315 |",
-  "| Company career pages | \u2705 checked | 754 |"
+  "| Reed | \u2705 checked | 333 |",
+  "| Adzuna | \u2705 checked | 150 |",
+  "| Jooble | \u2705 checked | 318 |",
+  "| Company career pages | \u2705 checked | 753 |"
  ],
- "found": 1552,
+ "found": 1554,
  "kept": 8,
  "new": 0,
  "filtered_out": {
-  "not an internship": 1085,
-  "wrong level or field": 80,
-  "not IT or cyber": 49
+  "not an internship": 1074,
+  "wrong level or field": 79,
+  "not IT or cyber": 48
  },
  "warnings": [
   "greenhouse:truelayer failed: HTTPSConnectionPool(host='boards-api.eu.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/truelayer/jobs?\u2026 (Caused by NameResolutionError(\"HTTPSConnection(host='boards-api.eu.greenhouse.io', port=443): Failed to resolve 'boards-api.eu.greenhouse.io' ([",
@@ -33,7 +33,7 @@
   "greenhouse:monzo": 51,
   "greenhouse:cloudflare": 0,
   "greenhouse:gocardless": 2,
-  "greenhouse:deliveroo": 109,
+  "greenhouse:deliveroo": 110,
   "greenhouse:datadog": 15,
   "greenhouse:elastic": 26,
   "greenhouse:truelayer": "failed",
@@ -50,7 +50,7 @@
   "lever:mistral": "failed",
   "ashby:snyk": 6,
   "ashby:synthesia": 11,
-  "ashby:elevenlabs": 32,
+  "ashby:elevenlabs": 31,
   "ashby:multiverse": 18,
   "ashby:wayve": 49,
   "ashby:ramp": 9,
@@ -60,13 +60,13 @@
   "workday:lseg.wd3.myworkdayjobs.com/lseg/Careers": 14,
   "workday:spgi.wd5.myworkdayjobs.com/spgi/SPGI_Careers": 8,
   "workday:crowdstrike.wd5.myworkdayjobs.com/crowdstrike/crowdstrikecareers": 0,
-  "workday:mmc.wd1.myworkdayjobs.com/mmc/MMC": 4,
+  "workday:mmc.wd1.myworkdayjobs.com/mmc/MMC": 6,
   "workday:gsk.wd5.myworkdayjobs.com/gsk/GSKCareers": 6,
   "radancy:search.jobs.barclays": 11,
   "radancy:jobs.citi.com": 5,
   "radancy:careers.blackrock.com": 14,
   "radancy:careers.astrazeneca.com": 0,
-  "amazon:amazon": 13
+  "amazon:amazon": 10
  },
  "sample_rejected_titles": [
   " AWS Commercial Sales Internship",
@@ -88,13 +88,13 @@
   "2027 Placement Program - EMEA London, England 11/10/2026",
   "2027 Quantitative Masters Internship Programme - Investments - Quantitative Investing - London London, England 12/05/2026",
   "2027 Software Dev Engineer Intern (Embedded Systems) - UK",
-  "2027 Summer Intern - Account Analyst, London - PIMCO",
   "2027 Summer Internship July to Dec (6 Months) - Data Science & Marketing Effectiveness, London",
   "2027 Summer Internship Program - EMEA London, England 06/30/2026",
   "2027 Summer Internship, Research Scientist - PhD, Content Platform (London)",
   "2027 Summer Internship, Research Scientist - PhD, Personalization (London)",
   "2027 Technology Professional Degree Apprenticeship Programme (London)",
   "2027 Wealth Management (Transformation) Internship Programme",
+  "24-month Secondment - Staff, Forward Deployed Engineer - Document Generation & Regulatory",
   "ACSU Peer Support Specialist",
   "AI - Workshop Lead",
   "AI Engineer (Security/Infrastructure)",
