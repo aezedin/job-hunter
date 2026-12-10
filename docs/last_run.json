@@ -1,18 +1,18 @@
 {
- "at": "2026-12-09T19:54:22.556932+00:00",
+ "at": "2026-12-10T08:44:11.264616+00:00",
  "sources": [
-  "| Reed | \u2705 checked | 334 |",
-  "| Adzuna | \u2705 checked | 149 |",
-  "| Jooble | \u2705 checked | 329 |",
+  "| Reed | \u2705 checked | 333 |",
+  "| Adzuna | \u2705 checked | 151 |",
+  "| Jooble | \u2705 checked | 325 |",
   "| Company career pages | \u2705 checked | 748 |"
  ],
- "found": 1560,
+ "found": 1557,
  "kept": 8,
  "new": 0,
  "filtered_out": {
   "not an internship": 1080,
   "wrong level or field": 75,
-  "not IT or cyber": 48
+  "not IT or cyber": 50
  },
  "warnings": [
   "greenhouse:truelayer failed: HTTPSConnectionPool(host='boards-api.eu.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/truelayer/jobs?\u2026 (Caused by NameResolutionError(\"HTTPSConnection(host='boards-api.eu.greenhouse.io', port=443): Failed to resolve 'boards-api.eu.greenhouse.io' ([",
@@ -21,7 +21,7 @@
  ],
  "alerts_on": true,
  "boards": {
-  "greenhouse:mangroup": 23,
+  "greenhouse:mangroup": 22,
   "greenhouse:wehrtyou": 31,
   "greenhouse:jumptrading": 19,
   "greenhouse:squarepointcapital": 66,
@@ -33,7 +33,7 @@
   "greenhouse:monzo": 56,
   "greenhouse:cloudflare": 0,
   "greenhouse:gocardless": 2,
-  "greenhouse:deliveroo": 103,
+  "greenhouse:deliveroo": 102,
   "greenhouse:datadog": 14,
   "greenhouse:elastic": 25,
   "greenhouse:truelayer": "failed",
@@ -52,21 +52,21 @@
   "ashby:synthesia": 11,
   "ashby:elevenlabs": 31,
   "ashby:multiverse": 18,
-  "ashby:wayve": 49,
+  "ashby:wayve": 50,
   "ashby:ramp": 9,
   "ashby:lovable": 31,
   "workday:ms.wd5.myworkdayjobs.com/ms/External": 2,
-  "workday:mastercard.wd1.myworkdayjobs.com/mastercard/CorporateCareers": 2,
-  "workday:lseg.wd3.myworkdayjobs.com/lseg/Careers": 13,
-  "workday:spgi.wd5.myworkdayjobs.com/spgi/SPGI_Careers": 8,
+  "workday:mastercard.wd1.myworkdayjobs.com/mastercard/CorporateCareers": 1,
+  "workday:lseg.wd3.myworkdayjobs.com/lseg/Careers": 12,
+  "workday:spgi.wd5.myworkdayjobs.com/spgi/SPGI_Careers": 9,
   "workday:crowdstrike.wd5.myworkdayjobs.com/crowdstrike/crowdstrikecareers": 0,
   "workday:mmc.wd1.myworkdayjobs.com/mmc/MMC": 4,
-  "workday:gsk.wd5.myworkdayjobs.com/gsk/GSKCareers": 9,
-  "radancy:search.jobs.barclays": 13,
-  "radancy:jobs.citi.com": 5,
+  "workday:gsk.wd5.myworkdayjobs.com/gsk/GSKCareers": 10,
+  "radancy:search.jobs.barclays": 11,
+  "radancy:jobs.citi.com": 6,
   "radancy:careers.blackrock.com": 14,
   "radancy:careers.astrazeneca.com": 0,
-  "amazon:amazon": 10
+  "amazon:amazon": 12
  },
  "sample_rejected_titles": [
   " AWS Commercial Sales Internship",
@@ -90,6 +90,7 @@
   "2027 Summer Internship Program - EMEA London, England 06/30/2026",
   "2027 Summer Internship, Research Scientist - PhD, Content Platform (London)",
   "2027 Summer Internship, Research Scientist - PhD, Personalization (London)",
+  "2027 Summer Internship, Strategic Communications",
   "2027 Technology Professional Degree Apprenticeship Programme (London)",
   "2027 Wealth Management (Transformation) Internship Programme",
   "ACSU Peer Support Specialist",
@@ -107,7 +108,6 @@
   "AI Trainer - English Speaker (Remote)",
   "AI-Powered All-Source Intelligence Investigator \u2014 Remote",
   "AI-Powered Intelligence Investigator \u2014 All-Source, Remote",
-  "Academy Recruiter, EMEA",
-  "Account Executive"
+  "AIML Engineer, AI for Science"
  ]
 }
