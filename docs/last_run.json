@@ -1,19 +1,18 @@
 {
- "at": "2026-12-13T09:26:39.443499+00:00",
+ "at": "2026-12-14T01:33:10.895285+00:00",
  "sources": [
   "| Reed | \u2705 checked | 332 |",
-  "| Adzuna | \u2705 checked | 145 |",
-  "| Jooble | \u2705 checked | 321 |",
-  "| Company career pages | \u2705 checked | 744 |"
+  "| Adzuna | \u2705 checked | 142 |",
+  "| Jooble | \u2705 checked | 320 |",
+  "| Company career pages | \u2705 checked | 742 |"
  ],
- "found": 1542,
+ "found": 1536,
  "kept": 7,
  "new": 0,
  "filtered_out": {
   "not an internship": 1068,
-  "wrong level or field": 75,
+  "wrong level or field": 77,
   "not IT or cyber": 43,
-  "too old": 1,
   "advert says": 1
  },
  "warnings": [
@@ -23,7 +22,7 @@
  ],
  "alerts_on": true,
  "boards": {
-  "greenhouse:mangroup": 21,
+  "greenhouse:mangroup": 20,
   "greenhouse:wehrtyou": 32,
   "greenhouse:jumptrading": 19,
   "greenhouse:squarepointcapital": 66,
@@ -37,7 +36,7 @@
   "greenhouse:gocardless": 5,
   "greenhouse:deliveroo": 96,
   "greenhouse:datadog": 16,
-  "greenhouse:elastic": 23,
+  "greenhouse:elastic": 22,
   "greenhouse:truelayer": "failed",
   "greenhouse:wizinc": 5,
   "greenhouse:mavensecuritiesholdingltd": 15,
@@ -75,7 +74,6 @@
   " DevOps/High Performance Trading System Engineer | Trading Team",
   " Product Manager, Discovery ",
   " Senior Technical Support Engineer ",
-  "'27 Summer Analyst (Undergrad) \u2013 Real Estate Investments",
   "(Physical) Security Specialist Intern - 2027 Internship, DC Security",
   "12 Month - Business Intelligence Intern ",
   "1:1 Pastoral Support Worker",
@@ -87,7 +85,6 @@
   "2027 IMC PhD Fellowship",
   "2027 London Bloomberg Customer Support Internship - French, Spanish, Italian, Portuguese or Japanese speakers",
   "2027 Off-cycle Internship Program - EMEA London, England 06/29/2026",
-  "2027 PhD Quantitative Research Intern",
   "2027 Placement Program - EMEA London, England 11/10/2026",
   "2027 Software Dev Engineer Intern (Embedded Systems) - UK",
   "2027 Summer Internship July to Dec (6 Months) - Data Science & Marketing Effectiveness, London",
@@ -110,6 +107,8 @@
   "Account Executive",
   "Account Executive - New Business",
   "Account Manager (Bexleyheath/Orpington, Sidcup)",
-  "Account Manager - Deliveroo for Work"
+  "Account Manager - Deliveroo for Work",
+  "Acquiring Platform Delivery Lead, Barclaycard Payments, BPL",
+  "Administrative Business Partner"
  ]
 }
