@@ -1,16 +1,16 @@
 {
- "at": "2026-12-19T11:26:08.191232+00:00",
+ "at": "2026-12-19T16:28:57.370630+00:00",
  "sources": [
   "| Reed | \u2705 checked | 334 |",
   "| Adzuna | \u2705 checked | 146 |",
-  "| Jooble | \u2705 checked | 311 |",
+  "| Jooble | \u2705 checked | 288 |",
   "| Company career pages | \u2705 checked | 741 |"
  ],
- "found": 1532,
- "kept": 7,
+ "found": 1509,
+ "kept": 8,
  "new": 0,
  "filtered_out": {
-  "not an internship": 1045,
+  "not an internship": 1034,
   "wrong level or field": 88,
   "not IT or cyber": 39,
   "advert says": 1
@@ -97,18 +97,18 @@
   "2027 Systematic Quant Researcher Internship (6-Month Off-Cycle)",
   "2027 Systematic Quant Researcher Internship 6-Month Off-Cycle - Man Group plc",
   "2027 Technology Professional Degree Apprenticeship Programme (London)",
-  "2027 UK High Yield Summer Internship - Barings",
   "ACSU Peer Support Specialist",
   "AI & Data-Led Growth Marketing Manager",
   "AI - Workshop Lead",
   "AI Engineer (Security/Infrastructure)",
-  "AI Launch Film Producer \u2014 End-to-End Creative Lead",
-  "AI Mental Health Growth & Experimentation Lead",
   "AI Quality Reviewer - English Speaker (Remote)",
   "AI Research Engineer",
   "AI Researcher",
   "AI Researcher, LLMs",
   "AI Response Reviewer - English (Remote)",
-  "AI Scientist, Safety"
+  "AI Scientist, Safety",
+  "AI Technology PhD Research Internship",
+  "AI Trainer - English Speaker (Remote)",
+  "AI Transformation Lead"
  ]
 }
