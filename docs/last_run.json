@@ -1,18 +1,18 @@
 {
- "at": "2026-12-19T16:28:57.370630+00:00",
+ "at": "2026-12-19T20:50:59.968387+00:00",
  "sources": [
   "| Reed | \u2705 checked | 334 |",
   "| Adzuna | \u2705 checked | 146 |",
-  "| Jooble | \u2705 checked | 288 |",
-  "| Company career pages | \u2705 checked | 741 |"
+  "| Jooble | \u2705 checked | 302 |",
+  "| Company career pages | \u2705 checked | 742 |"
  ],
- "found": 1509,
- "kept": 8,
+ "found": 1524,
+ "kept": 7,
  "new": 0,
  "filtered_out": {
-  "not an internship": 1034,
-  "wrong level or field": 88,
-  "not IT or cyber": 39,
+  "not an internship": 1037,
+  "wrong level or field": 89,
+  "not IT or cyber": 40,
   "advert says": 1
  },
  "warnings": [
@@ -67,7 +67,7 @@
   "radancy:jobs.citi.com": 11,
   "radancy:careers.blackrock.com": 16,
   "radancy:careers.astrazeneca.com": 2,
-  "amazon:amazon": 10
+  "amazon:amazon": 11
  },
  "sample_rejected_titles": [
   " DevOps/High Performance Trading System Engineer | Trading Team",
