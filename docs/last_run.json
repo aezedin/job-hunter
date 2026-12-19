@@ -1,18 +1,18 @@
 {
- "at": "2026-12-19T01:01:52.746836+00:00",
+ "at": "2026-12-19T11:26:08.191232+00:00",
  "sources": [
   "| Reed | \u2705 checked | 334 |",
-  "| Adzuna | \u2705 checked | 147 |",
-  "| Jooble | \u2705 checked | 319 |",
-  "| Company career pages | \u2705 checked | 740 |"
+  "| Adzuna | \u2705 checked | 146 |",
+  "| Jooble | \u2705 checked | 311 |",
+  "| Company career pages | \u2705 checked | 741 |"
  ],
- "found": 1540,
+ "found": 1532,
  "kept": 7,
  "new": 0,
  "filtered_out": {
-  "not an internship": 1047,
-  "wrong level or field": 83,
-  "not IT or cyber": 40,
+  "not an internship": 1045,
+  "wrong level or field": 88,
+  "not IT or cyber": 39,
   "advert says": 1
  },
  "warnings": [
@@ -54,20 +54,20 @@
   "ashby:elevenlabs": 35,
   "ashby:multiverse": 17,
   "ashby:wayve": 49,
-  "ashby:ramp": 10,
+  "ashby:ramp": 13,
   "ashby:lovable": 30,
   "workday:ms.wd5.myworkdayjobs.com/ms/External": 1,
   "workday:mastercard.wd1.myworkdayjobs.com/mastercard/CorporateCareers": 4,
   "workday:lseg.wd3.myworkdayjobs.com/lseg/Careers": 12,
   "workday:spgi.wd5.myworkdayjobs.com/spgi/SPGI_Careers": 5,
   "workday:crowdstrike.wd5.myworkdayjobs.com/crowdstrike/crowdstrikecareers": 0,
-  "workday:mmc.wd1.myworkdayjobs.com/mmc/MMC": 4,
+  "workday:mmc.wd1.myworkdayjobs.com/mmc/MMC": 3,
   "workday:gsk.wd5.myworkdayjobs.com/gsk/GSKCareers": 10,
   "radancy:search.jobs.barclays": 19,
   "radancy:jobs.citi.com": 11,
   "radancy:careers.blackrock.com": 16,
   "radancy:careers.astrazeneca.com": 2,
-  "amazon:amazon": 11
+  "amazon:amazon": 10
  },
  "sample_rejected_titles": [
   " DevOps/High Performance Trading System Engineer | Trading Team",
@@ -83,7 +83,6 @@
   "2027 Client and Product Summer Internship Program - EMEA London, England 06/30/2026",
   "2027 Customer and Digital - Data Science Graduate Programme London",
   "2027 Customer and Digital - Data Science Summer Internship Programme London",
-  "2027 Degree Apprenticeship Development Programme - Technology (London)",
   "2027 EMEA Spring Week Pipeline",
   "2027 Full-Time Analyst Program - EMEA London, England 06/30/2026",
   "2027 IMC PhD Fellowship",
@@ -109,6 +108,7 @@
   "AI Research Engineer",
   "AI Researcher",
   "AI Researcher, LLMs",
-  "AI Response Reviewer - English (Remote)"
+  "AI Response Reviewer - English (Remote)",
+  "AI Scientist, Safety"
  ]
 }
