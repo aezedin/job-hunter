@@ -1,16 +1,16 @@
 {
- "at": "2026-12-20T11:32:52.710013+00:00",
+ "at": "2026-12-20T16:44:35.064704+00:00",
  "sources": [
   "| Reed | \u2705 checked | 334 |",
   "| Adzuna | \u2705 checked | 144 |",
-  "| Jooble | \u2705 checked | 315 |",
+  "| Jooble | \u2705 checked | 313 |",
   "| Company career pages | \u2705 checked | 742 |"
  ],
- "found": 1535,
+ "found": 1533,
  "kept": 7,
  "new": 0,
  "filtered_out": {
-  "not an internship": 1042,
+  "not an internship": 1034,
   "wrong level or field": 92,
   "not IT or cyber": 36,
   "advert says": 1
