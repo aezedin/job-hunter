@@ -1,18 +1,18 @@
 {
- "at": "2026-12-20T00:24:42.744786+00:00",
+ "at": "2026-12-20T11:32:52.710013+00:00",
  "sources": [
   "| Reed | \u2705 checked | 334 |",
-  "| Adzuna | \u2705 checked | 146 |",
-  "| Jooble | \u2705 checked | 311 |",
+  "| Adzuna | \u2705 checked | 144 |",
+  "| Jooble | \u2705 checked | 315 |",
   "| Company career pages | \u2705 checked | 742 |"
  ],
- "found": 1533,
+ "found": 1535,
  "kept": 7,
  "new": 0,
  "filtered_out": {
-  "not an internship": 1040,
-  "wrong level or field": 89,
-  "not IT or cyber": 40,
+  "not an internship": 1042,
+  "wrong level or field": 92,
+  "not IT or cyber": 36,
   "advert says": 1
  },
  "warnings": [
@@ -78,12 +78,10 @@
   "1:1 Pastoral Support Worker",
   "2027 AWS Early Career Talent Commercial Sales Representative (English, Arabic, Hebrew)",
   "2027 Bloomberg Apprenticeship: Digital Technology Solutions Level 6 - Enterprise Services",
-  "2027 Bloomberg Apprenticeship: Digital Technology Solutions Level 6 - Software Engineering",
   "2027 Client and Product Graduate Rotational Program - EMEA London, England 06/30/2026",
   "2027 Client and Product Summer Internship Program - EMEA London, England 06/30/2026",
   "2027 Customer and Digital - Data Science Graduate Programme London",
   "2027 Customer and Digital - Data Science Summer Internship Programme London",
-  "2027 EMEA Spring Week Pipeline",
   "2027 Full-Time Analyst Program - EMEA London, England 06/30/2026",
   "2027 IMC PhD Fellowship",
   "2027 London Bloomberg Customer Support Internship - French, Spanish, Italian, Portuguese or Japanese speakers",
@@ -109,6 +107,8 @@
   "AI Scientist, Safety",
   "AI Technology PhD Research Internship",
   "AI Trainer - English Speaker (Remote)",
-  "AI Transformation Lead"
+  "AI Transformation Lead",
+  "Academy Recruiter, EMEA",
+  "Account Director - Social and Influencer"
  ]
 }
