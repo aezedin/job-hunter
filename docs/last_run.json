@@ -1,18 +1,18 @@
 {
- "at": "2026-12-21T00:54:47.846053+00:00",
+ "at": "2026-12-21T14:04:17.388182+00:00",
  "sources": [
-  "| Reed | \u2705 checked | 334 |",
-  "| Adzuna | \u2705 checked | 144 |",
-  "| Jooble | \u2705 checked | 315 |",
-  "| Company career pages | \u2705 checked | 742 |"
+  "| Reed | \u2705 checked | 333 |",
+  "| Adzuna | \u2705 checked | 145 |",
+  "| Jooble | \u2705 checked | 316 |",
+  "| Company career pages | \u2705 checked | 744 |"
  ],
- "found": 1535,
+ "found": 1538,
  "kept": 8,
- "new": 1,
+ "new": 0,
  "filtered_out": {
-  "not an internship": 1038,
-  "wrong level or field": 92,
-  "not IT or cyber": 36,
+  "not an internship": 1045,
+  "wrong level or field": 91,
+  "not IT or cyber": 37,
   "advert says": 1
  },
  "warnings": [
@@ -22,16 +22,16 @@
  ],
  "alerts_on": true,
  "boards": {
-  "greenhouse:mangroup": 20,
+  "greenhouse:mangroup": 19,
   "greenhouse:wehrtyou": 31,
-  "greenhouse:jumptrading": 12,
+  "greenhouse:jumptrading": 11,
   "greenhouse:squarepointcapital": 65,
   "greenhouse:imc": 9,
   "greenhouse:drweng": 47,
   "greenhouse:xtxmarketstechnologies": 3,
   "greenhouse:recordedfuture": 2,
   "greenhouse:huntress": 9,
-  "greenhouse:monzo": 48,
+  "greenhouse:monzo": 54,
   "greenhouse:cloudflare": 0,
   "greenhouse:gocardless": 5,
   "greenhouse:deliveroo": 100,
@@ -52,22 +52,22 @@
   "ashby:snyk": 4,
   "ashby:synthesia": 6,
   "ashby:elevenlabs": 35,
-  "ashby:multiverse": 17,
-  "ashby:wayve": 49,
+  "ashby:multiverse": 18,
+  "ashby:wayve": 47,
   "ashby:ramp": 13,
   "ashby:lovable": 30,
-  "workday:ms.wd5.myworkdayjobs.com/ms/External": 1,
+  "workday:ms.wd5.myworkdayjobs.com/ms/External": 2,
   "workday:mastercard.wd1.myworkdayjobs.com/mastercard/CorporateCareers": 4,
-  "workday:lseg.wd3.myworkdayjobs.com/lseg/Careers": 12,
+  "workday:lseg.wd3.myworkdayjobs.com/lseg/Careers": 14,
   "workday:spgi.wd5.myworkdayjobs.com/spgi/SPGI_Careers": 5,
-  "workday:crowdstrike.wd5.myworkdayjobs.com/crowdstrike/crowdstrikecareers": 0,
-  "workday:mmc.wd1.myworkdayjobs.com/mmc/MMC": 3,
-  "workday:gsk.wd5.myworkdayjobs.com/gsk/GSKCareers": 10,
+  "workday:crowdstrike.wd5.myworkdayjobs.com/crowdstrike/crowdstrikecareers": 1,
+  "workday:mmc.wd1.myworkdayjobs.com/mmc/MMC": 4,
+  "workday:gsk.wd5.myworkdayjobs.com/gsk/GSKCareers": 7,
   "radancy:search.jobs.barclays": 19,
-  "radancy:jobs.citi.com": 11,
+  "radancy:jobs.citi.com": 9,
   "radancy:careers.blackrock.com": 16,
   "radancy:careers.astrazeneca.com": 2,
-  "amazon:amazon": 11
+  "amazon:amazon": 10
  },
  "sample_rejected_titles": [
   " DevOps/High Performance Trading System Engineer | Trading Team",
@@ -98,6 +98,7 @@
   "ACSU Peer Support Specialist",
   "AI & Data-Led Growth Marketing Manager",
   "AI - Workshop Lead",
+  "AI Cloud Infrastructure Engineer",
   "AI Engineer (Security/Infrastructure)",
   "AI Quality Reviewer - English Speaker (Remote)",
   "AI Research Engineer",
@@ -108,7 +109,6 @@
   "AI Technology PhD Research Internship",
   "AI Trainer - English Speaker (Remote)",
   "AI Transformation Lead",
-  "Academy Recruiter, EMEA",
-  "Account Director - Social and Influencer"
+  "Academy Recruiter, EMEA"
  ]
 }
