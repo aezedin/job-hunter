@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T21:01:13.058166+00:00",
+ "updated": "2026-12-21T00:54:47.958302+00:00",
  "jobs": [
   {
    "source": "adzuna",
@@ -879,6 +879,32 @@
    "salary_text": "not listed",
    "status": "new",
    "first_seen": "2026-10-13T14:02:43.547898+00:00",
+   "notes": ""
+  },
+  {
+   "source": "adzuna",
+   "source_id": "6013814312",
+   "title": "Data and Insight Apprentice",
+   "company": "News UK",
+   "location": "London, UK",
+   "url": "https://www.adzuna.co.uk/jobs/details/6013814312?utm_medium=api&utm_source=d11271dd",
+   "posted_at": "2026-12-20T23:04:05+00:00",
+   "description": "Data and Insight Apprentice Location: London Department: Technology Salary Details: Not Specified Advertising End Date 10 Sep Job Description Start Date: Jan Course: Data & Insights For Business Decisions - Level 3 Are you curious and enjoy solving problems? Do you love working with data and working with a wide array of people? Would you like to earn a salary while gaining practical experience and studying? If so, this role could be perfect for you, allowing you to apply your new skills and kno\u2026",
+   "salary_min": null,
+   "salary_max": null,
+   "applicants": null,
+   "apply_type": "company-site",
+   "contract_type": "contract",
+   "score": 35,
+   "reasons": [
+    "internship",
+    "first-year programme",
+    "posted today"
+   ],
+   "key": "987ae0e76250",
+   "salary_text": "not listed",
+   "status": "new",
+   "first_seen": "2026-12-21T00:54:47.842884+00:00",
    "notes": ""
   },
   {
