@@ -1,18 +1,18 @@
 {
- "at": "2026-12-21T22:51:01.763567+00:00",
+ "at": "2026-12-22T13:23:57.856871+00:00",
  "sources": [
   "| Reed | \u2705 checked | 335 |",
-  "| Adzuna | \u2705 checked | 149 |",
-  "| Jooble | \u2705 checked | 307 |",
-  "| Company career pages | \u2705 checked | 747 |"
+  "| Adzuna | \u2705 checked | 153 |",
+  "| Jooble | \u2705 checked | 314 |",
+  "| Company career pages | \u2705 checked | 738 |"
  ],
- "found": 1538,
+ "found": 1540,
  "kept": 8,
  "new": 0,
  "filtered_out": {
-  "not an internship": 1047,
-  "wrong level or field": 92,
-  "not IT or cyber": 36,
+  "not an internship": 1043,
+  "wrong level or field": 93,
+  "not IT or cyber": 33,
   "advert says": 1
  },
  "warnings": [
@@ -27,9 +27,9 @@
   "greenhouse:jumptrading": 11,
   "greenhouse:squarepointcapital": 65,
   "greenhouse:imc": 9,
-  "greenhouse:drweng": 47,
+  "greenhouse:drweng": 46,
   "greenhouse:xtxmarketstechnologies": 3,
-  "greenhouse:recordedfuture": 2,
+  "greenhouse:recordedfuture": 5,
   "greenhouse:huntress": 7,
   "greenhouse:monzo": 54,
   "greenhouse:cloudflare": 0,
@@ -51,22 +51,22 @@
   "lever:mistral": "failed",
   "ashby:snyk": 4,
   "ashby:synthesia": 8,
-  "ashby:elevenlabs": 34,
-  "ashby:multiverse": 19,
+  "ashby:elevenlabs": 33,
+  "ashby:multiverse": 20,
   "ashby:wayve": 47,
   "ashby:ramp": 13,
-  "ashby:lovable": 31,
-  "workday:ms.wd5.myworkdayjobs.com/ms/External": 2,
-  "workday:mastercard.wd1.myworkdayjobs.com/mastercard/CorporateCareers": 2,
-  "workday:lseg.wd3.myworkdayjobs.com/lseg/Careers": 16,
+  "ashby:lovable": 30,
+  "workday:ms.wd5.myworkdayjobs.com/ms/External": 3,
+  "workday:mastercard.wd1.myworkdayjobs.com/mastercard/CorporateCareers": 1,
+  "workday:lseg.wd3.myworkdayjobs.com/lseg/Careers": 9,
   "workday:spgi.wd5.myworkdayjobs.com/spgi/SPGI_Careers": 5,
-  "workday:crowdstrike.wd5.myworkdayjobs.com/crowdstrike/crowdstrikecareers": 1,
+  "workday:crowdstrike.wd5.myworkdayjobs.com/crowdstrike/crowdstrikecareers": 0,
   "workday:mmc.wd1.myworkdayjobs.com/mmc/MMC": 4,
-  "workday:gsk.wd5.myworkdayjobs.com/gsk/GSKCareers": 7,
+  "workday:gsk.wd5.myworkdayjobs.com/gsk/GSKCareers": 5,
   "radancy:search.jobs.barclays": 22,
-  "radancy:jobs.citi.com": 9,
+  "radancy:jobs.citi.com": 8,
   "radancy:careers.blackrock.com": 16,
-  "radancy:careers.astrazeneca.com": 2,
+  "radancy:careers.astrazeneca.com": 3,
   "amazon:amazon": 11
  },
  "sample_rejected_titles": [
@@ -84,7 +84,6 @@
   "2027 Customer and Digital - Data Science Summer Internship Programme London",
   "2027 Full-Time Analyst Program - EMEA London, England 06/30/2026",
   "2027 IMC PhD Fellowship",
-  "2027 London Bloomberg Customer Support Internship - French, Spanish, Italian, Portuguese or Japanese speakers",
   "2027 Off-cycle Internship Program - EMEA",
   "2027 Off-cycle Internship Program - EMEA London, England 06/29/2026",
   "2027 Operations Analyst Degree Apprenticeship Programme London",
@@ -109,6 +108,7 @@
   "AI Trainer - English Speaker (Remote)",
   "AI Transformation Lead",
   "Academy Recruiter, EMEA",
-  "Account Director - Social and Influencer"
+  "Account Executive",
+  "Account Executive - New Business"
  ]
 }
