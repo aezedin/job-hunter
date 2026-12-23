@@ -1,31 +1,24 @@
 {
- "at": "2026-12-23T19:46:20.544195+00:00",
+ "at": "2026-12-23T23:57:40.505786+00:00",
  "sources": [
   "| Reed | \u2705 checked | 335 |",
-  "| Adzuna | \u2705 checked | 163 |",
-  "| Jooble | \u2705 checked | 304 |",
-  "| Company career pages | \u2705 checked | 706 |"
+  "| Adzuna | \u2705 checked | 162 |",
+  "| Jooble | \u2705 checked | 308 |",
+  "| Company career pages | \u2705 checked | 740 |"
  ],
- "found": 1508,
+ "found": 1545,
  "kept": 8,
  "new": 0,
  "filtered_out": {
-  "not an internship": 1021,
-  "wrong level or field": 91,
-  "not IT or cyber": 29,
+  "not an internship": 1056,
+  "wrong level or field": 93,
+  "not IT or cyber": 31,
   "advert says": 1
  },
  "warnings": [
   "greenhouse:truelayer failed: HTTPSConnectionPool(host='boards-api.eu.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/truelayer/jobs?\u2026 (Caused by NameResolutionError(\"HTTPSConnection(host='boards-api.eu.greenhouse.io', port=443): Failed to resolve 'boards-api.eu.greenhouse.io' ([",
   "lever:kraken failed: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/kraken?\u2026",
-  "lever:mistral failed: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/mistral?\u2026",
-  "workday:ms.wd5.myworkdayjobs.com/ms/External failed: 429 Client Error: Too Many Requests for url: https://ms.wd5.myworkdayjobs.com/wday/cxs/ms/External/jobs",
-  "workday:mastercard.wd1.myworkdayjobs.com/mastercard/CorporateCareers failed: 429 Client Error: Too Many Requests for url: https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers/jobs",
-  "workday:lseg.wd3.myworkdayjobs.com/lseg/Careers failed: 429 Client Error: Too Many Requests for url: https://lseg.wd3.myworkdayjobs.com/wday/cxs/lseg/Careers/jobs",
-  "workday:spgi.wd5.myworkdayjobs.com/spgi/SPGI_Careers failed: 429 Client Error: Too Many Requests for url: https://spgi.wd5.myworkdayjobs.com/wday/cxs/spgi/SPGI_Careers/jobs",
-  "workday:crowdstrike.wd5.myworkdayjobs.com/crowdstrike/crowdstrikecareers failed: 429 Client Error: Too Many Requests for url: https://crowdstrike.wd5.myworkdayjobs.com/wday/cxs/crowdstrike/crowdstrikecareers/jobs",
-  "workday:mmc.wd1.myworkdayjobs.com/mmc/MMC failed: 429 Client Error: Too Many Requests for url: https://mmc.wd1.myworkdayjobs.com/wday/cxs/mmc/MMC/jobs",
-  "workday:gsk.wd5.myworkdayjobs.com/gsk/GSKCareers failed: 429 Client Error: Too Many Requests for url: https://gsk.wd5.myworkdayjobs.com/wday/cxs/gsk/GSKCareers/jobs"
+  "lever:mistral failed: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/mistral?\u2026"
  ],
  "alerts_on": true,
  "boards": {
@@ -63,13 +56,13 @@
   "ashby:wayve": 48,
   "ashby:ramp": 13,
   "ashby:lovable": 29,
-  "workday:ms.wd5.myworkdayjobs.com/ms/External": "failed",
-  "workday:mastercard.wd1.myworkdayjobs.com/mastercard/CorporateCareers": "failed",
-  "workday:lseg.wd3.myworkdayjobs.com/lseg/Careers": "failed",
-  "workday:spgi.wd5.myworkdayjobs.com/spgi/SPGI_Careers": "failed",
-  "workday:crowdstrike.wd5.myworkdayjobs.com/crowdstrike/crowdstrikecareers": "failed",
-  "workday:mmc.wd1.myworkdayjobs.com/mmc/MMC": "failed",
-  "workday:gsk.wd5.myworkdayjobs.com/gsk/GSKCareers": "failed",
+  "workday:ms.wd5.myworkdayjobs.com/ms/External": 2,
+  "workday:mastercard.wd1.myworkdayjobs.com/mastercard/CorporateCareers": 4,
+  "workday:lseg.wd3.myworkdayjobs.com/lseg/Careers": 12,
+  "workday:spgi.wd5.myworkdayjobs.com/spgi/SPGI_Careers": 5,
+  "workday:crowdstrike.wd5.myworkdayjobs.com/crowdstrike/crowdstrikecareers": 2,
+  "workday:mmc.wd1.myworkdayjobs.com/mmc/MMC": 5,
+  "workday:gsk.wd5.myworkdayjobs.com/gsk/GSKCareers": 4,
   "radancy:search.jobs.barclays": 20,
   "radancy:jobs.citi.com": 7,
   "radancy:careers.blackrock.com": 16,
@@ -80,6 +73,10 @@
   " DevOps/High Performance Trading System Engineer | Trading Team",
   " Product Manager, Discovery ",
   " Senior Technical Support Engineer ",
+  "(Air Evac Lifeteam) Pilot Positions - USA",
+  "(Air Evac) HAA Pilot Positions - USA",
+  "(Air Evac) Pilot Positions - USA",
+  "(GMR) HAA Pilots - USA",
   "(Physical) Security Specialist Intern - 2027 Internship, DC Security",
   "12 Month - Business Intelligence Intern ",
   "1:1 Pastoral Support Worker",
@@ -112,10 +109,6 @@
   "AI Researcher, LLMs",
   "AI Response Reviewer - English (Remote)",
   "AI Scientist, Safety",
-  "AI Technology PhD Research Internship",
-  "AI Trainer - English Speaker (Remote)",
-  "AI Transformation Lead",
-  "Academy Recruiter, EMEA",
-  "Account Director (UK&I)"
+  "AI Technology PhD Research Internship"
  ]
 }
