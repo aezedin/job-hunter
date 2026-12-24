@@ -1,23 +1,23 @@
 {
- "at": "2026-12-24T13:09:44.685191+00:00",
+ "at": "2026-12-24T19:47:13.062325+00:00",
  "sources": [
   "| Reed | \u2705 checked | 334 |",
-  "| Adzuna | \u2705 checked | 164 |",
-  "| Jooble | \u2705 checked | 312 |",
-  "| Company career pages | \u2705 checked | 691 |"
+  "| Adzuna | \u2705 checked | 165 |",
+  "| Jooble | \u2705 checked | 314 |",
+  "| Company career pages | \u2705 checked | 737 |"
  ],
- "found": 1501,
+ "found": 1550,
  "kept": 7,
  "new": 0,
  "filtered_out": {
-  "not an internship": 1012,
-  "wrong level or field": 82,
-  "not IT or cyber": 35,
-  "advert says": 1
+  "not an internship": 1049,
+  "wrong level or field": 89,
+  "not IT or cyber": 34,
+  "advert says": 1,
+  "not open to first-years": 1
  },
  "warnings": [
   "greenhouse:truelayer failed: HTTPSConnectionPool(host='boards-api.eu.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/truelayer/jobs?\u2026 (Caused by NameResolutionError(\"HTTPSConnection(host='boards-api.eu.greenhouse.io', port=443): Failed to resolve 'boards-api.eu.greenhouse.io' ([",
-  "lever:palantir failed: HTTPSConnectionPool(host='api.lever.co', port=443): Read timed out. (read timeout=20)",
   "lever:kraken failed: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/kraken?\u2026",
   "lever:mistral failed: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/mistral?\u2026"
  ],
@@ -35,7 +35,7 @@
   "greenhouse:monzo": 53,
   "greenhouse:cloudflare": 0,
   "greenhouse:gocardless": 5,
-  "greenhouse:deliveroo": 100,
+  "greenhouse:deliveroo": 101,
   "greenhouse:datadog": 18,
   "greenhouse:elastic": 20,
   "greenhouse:truelayer": "failed",
@@ -43,11 +43,11 @@
   "greenhouse:mavensecuritiesholdingltd": 16,
   "greenhouse:towerresearchcapital": 8,
   "greenhouse:flowtraders": 1,
-  "greenhouse:point72": 18,
+  "greenhouse:point72": 19,
   "greenhouse:marshallwace": 0,
   "greenhouse:optiver": 0,
   "greenhouse:graphcore": 14,
-  "lever:palantir": "failed",
+  "lever:palantir": 43,
   "lever:kraken": "failed",
   "lever:mistral": "failed",
   "ashby:snyk": 5,
@@ -56,11 +56,11 @@
   "ashby:multiverse": 20,
   "ashby:wayve": 48,
   "ashby:ramp": 13,
-  "ashby:lovable": 28,
+  "ashby:lovable": 29,
   "workday:ms.wd5.myworkdayjobs.com/ms/External": 2,
   "workday:mastercard.wd1.myworkdayjobs.com/mastercard/CorporateCareers": 4,
-  "workday:lseg.wd3.myworkdayjobs.com/lseg/Careers": 13,
-  "workday:spgi.wd5.myworkdayjobs.com/spgi/SPGI_Careers": 5,
+  "workday:lseg.wd3.myworkdayjobs.com/lseg/Careers": 10,
+  "workday:spgi.wd5.myworkdayjobs.com/spgi/SPGI_Careers": 8,
   "workday:crowdstrike.wd5.myworkdayjobs.com/crowdstrike/crowdstrikecareers": 2,
   "workday:mmc.wd1.myworkdayjobs.com/mmc/MMC": 4,
   "workday:gsk.wd5.myworkdayjobs.com/gsk/GSKCareers": 3,
@@ -82,7 +82,6 @@
   "12 Month - Business Intelligence Intern ",
   "1:1 Pastoral Support Worker",
   "2027 AWS Early Career Talent Commercial Sales Representative (English, Arabic, Hebrew)",
-  "2027 Applied Scientist Internship \u2013 PhD, Amazon University Talent Acquisition",
   "2027 Bloomberg Apprenticeship: Digital Technology Solutions Level 6 - Enterprise Services",
   "2027 Client and Product Graduate Rotational Program - EMEA London, England 06/30/2026",
   "2027 Client and Product Summer Internship Program - EMEA London, England 06/30/2026",
@@ -110,6 +109,7 @@
   "AI Researcher",
   "AI Researcher, LLMs",
   "AI Response Reviewer - English (Remote)",
-  "AI Scientist, Safety"
+  "AI Scientist, Safety",
+  "AI Technology PhD Research Internship"
  ]
 }
