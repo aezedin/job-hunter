@@ -1,12 +1,12 @@
 {
- "at": "2026-12-24T19:47:13.062325+00:00",
+ "at": "2026-12-24T23:54:27.904684+00:00",
  "sources": [
   "| Reed | \u2705 checked | 334 |",
   "| Adzuna | \u2705 checked | 165 |",
   "| Jooble | \u2705 checked | 314 |",
-  "| Company career pages | \u2705 checked | 737 |"
+  "| Company career pages | \u2705 checked | 735 |"
  ],
- "found": 1550,
+ "found": 1548,
  "kept": 7,
  "new": 0,
  "filtered_out": {
@@ -52,7 +52,7 @@
   "lever:mistral": "failed",
   "ashby:snyk": 5,
   "ashby:synthesia": 8,
-  "ashby:elevenlabs": 30,
+  "ashby:elevenlabs": 29,
   "ashby:multiverse": 20,
   "ashby:wayve": 48,
   "ashby:ramp": 13,
@@ -61,7 +61,7 @@
   "workday:mastercard.wd1.myworkdayjobs.com/mastercard/CorporateCareers": 4,
   "workday:lseg.wd3.myworkdayjobs.com/lseg/Careers": 10,
   "workday:spgi.wd5.myworkdayjobs.com/spgi/SPGI_Careers": 8,
-  "workday:crowdstrike.wd5.myworkdayjobs.com/crowdstrike/crowdstrikecareers": 2,
+  "workday:crowdstrike.wd5.myworkdayjobs.com/crowdstrike/crowdstrikecareers": 1,
   "workday:mmc.wd1.myworkdayjobs.com/mmc/MMC": 4,
   "workday:gsk.wd5.myworkdayjobs.com/gsk/GSKCareers": 3,
   "radancy:search.jobs.barclays": 17,
