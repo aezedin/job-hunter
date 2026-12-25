@@ -1,17 +1,17 @@
 {
- "at": "2026-12-25T12:59:31.933811+00:00",
+ "at": "2026-12-25T19:32:53.649174+00:00",
  "sources": [
   "| Reed | \u2705 checked | 334 |",
-  "| Adzuna | \u2705 checked | 160 |",
+  "| Adzuna | \u2705 checked | 158 |",
   "| Jooble | \u2705 checked | 311 |",
   "| Company career pages | \u2705 checked | 735 |"
  ],
- "found": 1540,
+ "found": 1538,
  "kept": 6,
  "new": 0,
  "filtered_out": {
-  "not an internship": 1046,
-  "wrong level or field": 84,
+  "not an internship": 1047,
+  "wrong level or field": 85,
   "not IT or cyber": 36,
   "advert says": 1,
   "not open to first-years": 1
