@@ -1,28 +1,24 @@
 {
- "at": "2026-12-26T12:20:37.289769+00:00",
+ "at": "2026-12-26T18:38:11.281026+00:00",
  "sources": [
   "| Reed | \u2705 checked | 334 |",
   "| Adzuna | \u2705 checked | 157 |",
-  "| Jooble | \u2705 checked | 298 |",
+  "| Jooble | \u2705 checked | 300 |",
   "| Company career pages | \u2705 checked | 730 |"
  ],
- "found": 1519,
+ "found": 1521,
  "kept": 6,
  "new": 0,
  "filtered_out": {
-  "not an internship": 1038,
-  "wrong level or field": 86,
-  "not IT or cyber": 35,
+  "not an internship": 1039,
+  "wrong level or field": 85,
+  "not IT or cyber": 36,
   "advert says": 1
  },
  "warnings": [
   "greenhouse:truelayer failed: HTTPSConnectionPool(host='boards-api.eu.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/truelayer/jobs?\u2026 (Caused by NameResolutionError(\"HTTPSConnection(host='boards-api.eu.greenhouse.io', port=443): Failed to resolve 'boards-api.eu.greenhouse.io' ([",
   "lever:kraken failed: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/kraken?\u2026",
-  "lever:mistral failed: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/mistral?\u2026",
-  "workday lseg advert failed: 429 Client Error: Too Many Requests for url: https://lseg.wd3.myworkdayjobs.com/wday/cxs/lseg/Careers/job/Bucharest---Iuliu-Maniu-Boulevard/Senior-Software-Engineer-C--_R0122742",
-  "workday lseg advert failed: 429 Client Error: Too Many Requests for url: https://lseg.wd3.myworkdayjobs.com/wday/cxs/lseg/Careers/job/IND-Bangalore-TowerERMZ-Infin/Content-Infrastructure-Owner--Estimates_R0122761",
-  "workday lseg advert failed: 429 Client Error: Too Many Requests for url: https://lseg.wd3.myworkdayjobs.com/wday/cxs/lseg/Careers/job/London-St-Martins-Court/Senior-Java-Engineer_R0124943-1",
-  "workday lseg advert failed: 429 Client Error: Too Many Requests for url: https://lseg.wd3.myworkdayjobs.com/wday/cxs/lseg/Careers/job/London-United-Kingdom/Technology-Procurement-Opportunities--Category-Managers_R0126464"
+  "lever:mistral failed: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/mistral?\u2026"
  ],
  "alerts_on": true,
  "boards": {
@@ -35,7 +31,7 @@
   "greenhouse:xtxmarketstechnologies": 3,
   "greenhouse:recordedfuture": 8,
   "greenhouse:huntress": 7,
-  "greenhouse:monzo": 53,
+  "greenhouse:monzo": 52,
   "greenhouse:cloudflare": 0,
   "greenhouse:gocardless": 5,
   "greenhouse:deliveroo": 101,
@@ -62,7 +58,7 @@
   "ashby:lovable": 29,
   "workday:ms.wd5.myworkdayjobs.com/ms/External": 2,
   "workday:mastercard.wd1.myworkdayjobs.com/mastercard/CorporateCareers": 4,
-  "workday:lseg.wd3.myworkdayjobs.com/lseg/Careers": 8,
+  "workday:lseg.wd3.myworkdayjobs.com/lseg/Careers": 10,
   "workday:spgi.wd5.myworkdayjobs.com/spgi/SPGI_Careers": 8,
   "workday:crowdstrike.wd5.myworkdayjobs.com/crowdstrike/crowdstrikecareers": 1,
   "workday:mmc.wd1.myworkdayjobs.com/mmc/MMC": 3,
@@ -71,7 +67,7 @@
   "radancy:jobs.citi.com": 7,
   "radancy:careers.blackrock.com": 15,
   "radancy:careers.astrazeneca.com": 2,
-  "amazon:amazon": 11
+  "amazon:amazon": 10
  },
  "sample_rejected_titles": [
   " DevOps/High Performance Trading System Engineer | Trading Team",
@@ -82,9 +78,9 @@
   "(Air Evac) Pilot Positions - USA",
   "(GMR) HAA Pilots - USA",
   "(Physical) Security Specialist Intern - 2027 Internship, DC Security",
-  "12 Month - Business Intelligence Intern ",
   "1:1 Pastoral Support Worker",
   "2027 AWS Early Career Talent Commercial Sales Representative (English, Arabic, Hebrew)",
+  "2027 Applied Scientist Internship \u2013 PhD, Amazon University Talent Acquisition",
   "2027 Client and Product Graduate Rotational Program - EMEA London, England 06/30/2026",
   "2027 Client and Product Summer Internship Program - EMEA London, England 06/30/2026",
   "2027 Customer and Digital - Data Science Graduate Programme London",
