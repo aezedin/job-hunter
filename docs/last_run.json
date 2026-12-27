@@ -1,17 +1,17 @@
 {
- "at": "2026-12-27T18:42:53.903219+00:00",
+ "at": "2026-12-27T23:28:16.454600+00:00",
  "sources": [
   "| Reed | \u2705 checked | 334 |",
   "| Adzuna | \u2705 checked | 155 |",
   "| Jooble | \u2705 checked | 314 |",
-  "| Company career pages | \u2705 checked | 732 |"
+  "| Company career pages | \u2705 checked | 731 |"
  ],
- "found": 1535,
+ "found": 1534,
  "kept": 6,
  "new": 0,
  "filtered_out": {
-  "not an internship": 1041,
-  "wrong level or field": 86,
+  "not an internship": 1042,
+  "wrong level or field": 85,
   "not IT or cyber": 37,
   "advert says": 1
  },
@@ -67,7 +67,7 @@
   "radancy:jobs.citi.com": 7,
   "radancy:careers.blackrock.com": 15,
   "radancy:careers.astrazeneca.com": 2,
-  "amazon:amazon": 11
+  "amazon:amazon": 10
  },
  "sample_rejected_titles": [
   " DevOps/High Performance Trading System Engineer | Trading Team",
@@ -78,9 +78,9 @@
   "(Air Evac) Pilot Positions - USA",
   "(GMR) HAA Pilots - USA",
   "(Physical) Security Specialist Intern - 2027 Internship, DC Security",
-  "12 Month - Business Intelligence Intern ",
   "1:1 Pastoral Support Worker",
   "2027 AWS Early Career Talent Commercial Sales Representative (English, Arabic, Hebrew)",
+  "2027 Applied Scientist Internship \u2013 PhD, Amazon University Talent Acquisition",
   "2027 Client and Product Graduate Rotational Program - EMEA London, England 06/30/2026",
   "2027 Client and Product Summer Internship Program - EMEA London, England 06/30/2026",
   "2027 Customer and Digital - Data Science Graduate Programme London",
