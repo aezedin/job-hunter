@@ -1,17 +1,17 @@
 {
- "at": "2026-12-26T23:21:58.867176+00:00",
+ "at": "2026-12-27T12:35:05.555055+00:00",
  "sources": [
   "| Reed | \u2705 checked | 334 |",
-  "| Adzuna | \u2705 checked | 157 |",
-  "| Jooble | \u2705 checked | 300 |",
-  "| Company career pages | \u2705 checked | 730 |"
+  "| Adzuna | \u2705 checked | 155 |",
+  "| Jooble | \u2705 checked | 304 |",
+  "| Company career pages | \u2705 checked | 732 |"
  ],
- "found": 1521,
+ "found": 1525,
  "kept": 6,
  "new": 0,
  "filtered_out": {
-  "not an internship": 1040,
-  "wrong level or field": 85,
+  "not an internship": 1043,
+  "wrong level or field": 86,
   "not IT or cyber": 36,
   "advert says": 1
  },
@@ -34,7 +34,7 @@
   "greenhouse:monzo": 52,
   "greenhouse:cloudflare": 0,
   "greenhouse:gocardless": 5,
-  "greenhouse:deliveroo": 101,
+  "greenhouse:deliveroo": 102,
   "greenhouse:datadog": 18,
   "greenhouse:elastic": 20,
   "greenhouse:truelayer": "failed",
@@ -67,7 +67,7 @@
   "radancy:jobs.citi.com": 7,
   "radancy:careers.blackrock.com": 15,
   "radancy:careers.astrazeneca.com": 2,
-  "amazon:amazon": 10
+  "amazon:amazon": 11
  },
  "sample_rejected_titles": [
   " DevOps/High Performance Trading System Engineer | Trading Team",
@@ -78,9 +78,9 @@
   "(Air Evac) Pilot Positions - USA",
   "(GMR) HAA Pilots - USA",
   "(Physical) Security Specialist Intern - 2027 Internship, DC Security",
+  "12 Month - Business Intelligence Intern ",
   "1:1 Pastoral Support Worker",
   "2027 AWS Early Career Talent Commercial Sales Representative (English, Arabic, Hebrew)",
-  "2027 Applied Scientist Internship \u2013 PhD, Amazon University Talent Acquisition",
   "2027 Client and Product Graduate Rotational Program - EMEA London, England 06/30/2026",
   "2027 Client and Product Summer Internship Program - EMEA London, England 06/30/2026",
   "2027 Customer and Digital - Data Science Graduate Programme London",
