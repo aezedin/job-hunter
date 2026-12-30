@@ -1,18 +1,18 @@
 {
- "at": "2026-12-30T02:34:42.610694+00:00",
+ "at": "2026-12-30T13:35:52.086267+00:00",
  "sources": [
-  "| Reed | \u2705 checked | 334 |",
-  "| Adzuna | \u2705 checked | 148 |",
-  "| Jooble | \u2705 checked | 308 |",
-  "| Company career pages | \u2705 checked | 720 |"
+  "| Reed | \u2705 checked | 336 |",
+  "| Adzuna | \u2705 checked | 149 |",
+  "| Jooble | \u2705 checked | 305 |",
+  "| Company career pages | \u2705 checked | 719 |"
  ],
- "found": 1510,
+ "found": 1509,
  "kept": 6,
  "new": 0,
  "filtered_out": {
-  "not an internship": 1017,
-  "wrong level or field": 82,
-  "not IT or cyber": 40,
+  "not an internship": 1018,
+  "wrong level or field": 83,
+  "not IT or cyber": 42,
   "advert says": 1
  },
  "warnings": [
@@ -31,7 +31,7 @@
   "greenhouse:xtxmarketstechnologies": 3,
   "greenhouse:recordedfuture": 7,
   "greenhouse:huntress": 7,
-  "greenhouse:monzo": 50,
+  "greenhouse:monzo": 49,
   "greenhouse:cloudflare": 0,
   "greenhouse:gocardless": 5,
   "greenhouse:deliveroo": 101,
@@ -62,9 +62,9 @@
   "workday:spgi.wd5.myworkdayjobs.com/spgi/SPGI_Careers": 8,
   "workday:crowdstrike.wd5.myworkdayjobs.com/crowdstrike/crowdstrikecareers": 0,
   "workday:mmc.wd1.myworkdayjobs.com/mmc/MMC": 3,
-  "workday:gsk.wd5.myworkdayjobs.com/gsk/GSKCareers": 1,
+  "workday:gsk.wd5.myworkdayjobs.com/gsk/GSKCareers": 0,
   "radancy:search.jobs.barclays": 18,
-  "radancy:jobs.citi.com": 6,
+  "radancy:jobs.citi.com": 7,
   "radancy:careers.blackrock.com": 15,
   "radancy:careers.astrazeneca.com": 3,
   "amazon:amazon": 11
