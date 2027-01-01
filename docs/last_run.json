@@ -1,17 +1,17 @@
 {
- "at": "2027-01-01T14:26:01.811444+00:00",
+ "at": "2027-01-01T21:57:55.679282+00:00",
  "sources": [
-  "| Reed | \u2705 checked | 335 |",
-  "| Adzuna | \u2705 checked | 145 |",
-  "| Jooble | \u2705 checked | 335 |",
+  "| Reed | \u2705 checked | 334 |",
+  "| Adzuna | \u2705 checked | 146 |",
+  "| Jooble | \u2705 checked | 350 |",
   "| Company career pages | \u2705 checked | 707 |"
  ],
- "found": 1522,
+ "found": 1537,
  "kept": 7,
- "new": 1,
+ "new": 0,
  "filtered_out": {
-  "not an internship": 1012,
-  "wrong level or field": 79,
+  "not an internship": 1061,
+  "wrong level or field": 80,
   "not IT or cyber": 37,
   "advert says": 1
  },
@@ -22,7 +22,7 @@
  ],
  "alerts_on": true,
  "boards": {
-  "greenhouse:mangroup": 18,
+  "greenhouse:mangroup": 17,
   "greenhouse:wehrtyou": 28,
   "greenhouse:jumptrading": 13,
   "greenhouse:squarepointcapital": 65,
@@ -67,20 +67,17 @@
   "radancy:jobs.citi.com": 3,
   "radancy:careers.blackrock.com": 15,
   "radancy:careers.astrazeneca.com": 3,
-  "amazon:amazon": 11
+  "amazon:amazon": 12
  },
  "sample_rejected_titles": [
   " DevOps/High Performance Trading System Engineer | Trading Team",
   " Product Manager, Discovery ",
   " Senior Technical Support Engineer ",
-  "(Air Evac Lifeteam) Pilot Positions - USA",
-  "(Air Evac) HAA Pilot Positions - USA",
-  "(Air Evac) Pilot Positions - USA",
-  "(GMR) HAA Pilots - USA",
   "(Physical) Security Specialist Intern - 2027 Internship, DC Security",
   "12 Month - Business Intelligence Intern ",
   "1:1 Pastoral Support Worker",
   "2027 AWS Early Career Talent Commercial Sales Representative (English, Arabic, Hebrew)",
+  "2027 Applied Scientist Internship \u2013 PhD, Amazon University Talent Acquisition",
   "2027 Client and Product Graduate Rotational Program - EMEA London, England 06/30/2026",
   "2027 Client and Product Summer Internship Program - EMEA London, England 06/30/2026",
   "2027 Customer and Digital - Data Science Graduate Programme London",
@@ -92,23 +89,26 @@
   "2027 Operations Analyst Degree Apprenticeship Programme London",
   "2027 Placement Program - EMEA London, England 11/10/2026",
   "2027 Summer Internship - Investment Banking (Global Energy, Power and Utilities Team)",
-  "2027 Systematic Quant Researcher Internship (6-Month Off-Cycle)",
-  "2027 Systematic Quant Researcher Internship 6-Month Off-Cycle - Man Group plc",
   "2027 Technology Professional Degree Apprenticeship Programme (London)",
   "ACSU Peer Support Specialist",
   "AI & Data-Led Growth Marketing Manager",
   "AI - Workshop Lead",
+  "AI Avatar Sessions Go-to-Market Leader",
+  "AI Customer Experience Solutions Architect",
   "AI Engineer (Security/Infrastructure)",
   "AI Quality Reviewer - English Speaker (Remote)",
   "AI Research Engineer",
   "AI Researcher",
   "AI Researcher, LLMs",
   "AI Response Reviewer - English (Remote)",
-  "AI Scientist, Safety",
   "AI Technology PhD Research Internship",
   "AI Trainer - English Speaker (Remote)",
   "AI Transformation Lead",
+  "AI-Driven Product Engineer: Own End-to-End Impact",
   "Academy Recruiter, EMEA",
-  "Account Director "
+  "Account Director ",
+  "Account Director (UK&I)",
+  "Account Executive",
+  "Account Executive - New Business"
  ]
 }
