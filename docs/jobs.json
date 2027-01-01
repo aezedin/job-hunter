@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T02:23:57.284438+00:00",
+ "updated": "2027-01-01T14:26:01.819725+00:00",
  "jobs": [
   {
    "source": "adzuna",
@@ -673,6 +673,31 @@
    "salary_text": "not listed",
    "status": "new",
    "first_seen": "2026-10-13T14:02:43.547898+00:00",
+   "notes": ""
+  },
+  {
+   "source": "jooble",
+   "source_id": "6897150898761525494",
+   "title": "Internship Character Animation with Neural Networks",
+   "company": "Apple",
+   "location": "London, KY",
+   "url": "https://jooble.org/away/6897150898761525494?p=1&pos=3&rgn=18836&cid=20947&ckey=cyber+security+internship&jobAge=536&brelb=15&scr=104.698784&bscr=104.698784&aq=5444476933763665259&elckey=-4141433232481030331",
+   "posted_at": "2026-12-10T00:00:00+00:00",
+   "description": "...animation technologies for Apple devices. Are you passionate about applying machine learning to animation and graphics In this internship you will get technical mentorship and guidance from senior engineers and researchers. You will investigate neural networkbased...",
+   "salary_min": null,
+   "salary_max": null,
+   "applicants": null,
+   "apply_type": "company-site",
+   "contract_type": "internship",
+   "score": 35,
+   "reasons": [
+    "IT/tech internship",
+    "skills: Networking"
+   ],
+   "key": "b2ebc4dd78c1",
+   "salary_text": "not listed",
+   "status": "new",
+   "first_seen": "2027-01-01T14:26:01.748525+00:00",
    "notes": ""
   },
   {

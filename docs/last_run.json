@@ -1,17 +1,17 @@
 {
- "at": "2027-01-01T02:23:57.277834+00:00",
+ "at": "2027-01-01T14:26:01.811444+00:00",
  "sources": [
-  "| Reed | \u2705 checked | 334 |",
-  "| Adzuna | \u2705 checked | 143 |",
-  "| Jooble | \u2705 checked | 293 |",
-  "| Company career pages | \u2705 checked | 712 |"
+  "| Reed | \u2705 checked | 335 |",
+  "| Adzuna | \u2705 checked | 145 |",
+  "| Jooble | \u2705 checked | 335 |",
+  "| Company career pages | \u2705 checked | 707 |"
  ],
- "found": 1482,
- "kept": 6,
- "new": 0,
+ "found": 1522,
+ "kept": 7,
+ "new": 1,
  "filtered_out": {
-  "not an internship": 1018,
-  "wrong level or field": 80,
+  "not an internship": 1012,
+  "wrong level or field": 79,
   "not IT or cyber": 37,
   "advert says": 1
  },
@@ -63,11 +63,11 @@
   "workday:crowdstrike.wd5.myworkdayjobs.com/crowdstrike/crowdstrikecareers": 0,
   "workday:mmc.wd1.myworkdayjobs.com/mmc/MMC": 3,
   "workday:gsk.wd5.myworkdayjobs.com/gsk/GSKCareers": 0,
-  "radancy:search.jobs.barclays": 16,
-  "radancy:jobs.citi.com": 6,
+  "radancy:search.jobs.barclays": 15,
+  "radancy:jobs.citi.com": 3,
   "radancy:careers.blackrock.com": 15,
   "radancy:careers.astrazeneca.com": 3,
-  "amazon:amazon": 12
+  "amazon:amazon": 11
  },
  "sample_rejected_titles": [
   " DevOps/High Performance Trading System Engineer | Trading Team",
@@ -81,7 +81,6 @@
   "12 Month - Business Intelligence Intern ",
   "1:1 Pastoral Support Worker",
   "2027 AWS Early Career Talent Commercial Sales Representative (English, Arabic, Hebrew)",
-  "2027 Applied Scientist Internship \u2013 PhD, Amazon University Talent Acquisition",
   "2027 Client and Product Graduate Rotational Program - EMEA London, England 06/30/2026",
   "2027 Client and Product Summer Internship Program - EMEA London, England 06/30/2026",
   "2027 Customer and Digital - Data Science Graduate Programme London",
@@ -96,7 +95,6 @@
   "2027 Systematic Quant Researcher Internship (6-Month Off-Cycle)",
   "2027 Systematic Quant Researcher Internship 6-Month Off-Cycle - Man Group plc",
   "2027 Technology Professional Degree Apprenticeship Programme (London)",
-  "ACE SALES ASSOCIATE",
   "ACSU Peer Support Specialist",
   "AI & Data-Led Growth Marketing Manager",
   "AI - Workshop Lead",
@@ -109,6 +107,8 @@
   "AI Scientist, Safety",
   "AI Technology PhD Research Internship",
   "AI Trainer - English Speaker (Remote)",
-  "AI Transformation Lead"
+  "AI Transformation Lead",
+  "Academy Recruiter, EMEA",
+  "Account Director "
  ]
 }
