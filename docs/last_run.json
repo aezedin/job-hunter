@@ -1,22 +1,23 @@
 {
- "at": "2027-01-02T02:26:25.122272+00:00",
+ "at": "2027-01-02T12:57:47.856418+00:00",
  "sources": [
   "| Reed | \u2705 checked | 334 |",
   "| Adzuna | \u2705 checked | 146 |",
   "| Jooble | \u2705 checked | 350 |",
-  "| Company career pages | \u2705 checked | 705 |"
+  "| Company career pages | \u2705 checked | 663 |"
  ],
- "found": 1535,
- "kept": 7,
+ "found": 1493,
+ "kept": 6,
  "new": 0,
  "filtered_out": {
-  "not an internship": 1057,
-  "wrong level or field": 79,
-  "not IT or cyber": 37,
+  "not an internship": 1024,
+  "wrong level or field": 72,
+  "not IT or cyber": 38,
   "advert says": 1
  },
  "warnings": [
   "greenhouse:truelayer failed: HTTPSConnectionPool(host='boards-api.eu.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/truelayer/jobs?\u2026 (Caused by NameResolutionError(\"HTTPSConnection(host='boards-api.eu.greenhouse.io', port=443): Failed to resolve 'boards-api.eu.greenhouse.io' ([",
+  "lever:palantir failed: HTTPSConnectionPool(host='api.lever.co', port=443): Read timed out. (read timeout=20)",
   "lever:kraken failed: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/kraken?\u2026",
   "lever:mistral failed: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/mistral?\u2026"
  ],
@@ -46,7 +47,7 @@
   "greenhouse:marshallwace": 0,
   "greenhouse:optiver": 0,
   "greenhouse:graphcore": 14,
-  "lever:palantir": 43,
+  "lever:palantir": "failed",
   "lever:kraken": "failed",
   "lever:mistral": "failed",
   "ashby:snyk": 6,
@@ -67,7 +68,7 @@
   "radancy:jobs.citi.com": 3,
   "radancy:careers.blackrock.com": 14,
   "radancy:careers.astrazeneca.com": 3,
-  "amazon:amazon": 11
+  "amazon:amazon": 12
  },
  "sample_rejected_titles": [
   " DevOps/High Performance Trading System Engineer | Trading Team",
@@ -77,6 +78,7 @@
   "12 Month - Business Intelligence Intern ",
   "1:1 Pastoral Support Worker",
   "2027 AWS Early Career Talent Commercial Sales Representative (English, Arabic, Hebrew)",
+  "2027 Applied Scientist Internship \u2013 PhD, Amazon University Talent Acquisition",
   "2027 Client and Product Graduate Rotational Program - EMEA London, England 06/30/2026",
   "2027 Client and Product Summer Internship Program - EMEA London, England 06/30/2026",
   "2027 Customer and Digital - Data Science Graduate Programme London",
@@ -108,7 +110,6 @@
   "Account Director (UK&I)",
   "Account Executive",
   "Account Executive - New Business",
-  "Account Executive, Startups, Activations",
-  "Account Manager"
+  "Account Executive, Startups, Activations"
  ]
 }

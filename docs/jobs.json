@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T02:26:25.131711+00:00",
+ "updated": "2027-01-02T12:57:47.863199+00:00",
  "jobs": [
   {
    "source": "adzuna",
@@ -469,32 +469,6 @@
    "salary_text": "not listed",
    "status": "new",
    "first_seen": "2026-11-15T13:21:40.010435+00:00",
-   "notes": ""
-  },
-  {
-   "source": "adzuna",
-   "source_id": "5951522210",
-   "title": "Technology Internship",
-   "company": "Shell",
-   "location": "London, UK",
-   "url": "https://www.adzuna.co.uk/jobs/details/5951522210?utm_medium=api&utm_source=d11271dd",
-   "posted_at": "2026-11-03T08:20:48+00:00",
-   "description": ", United Kingdom Worker Type: Interns (Fixed Term) (Trainee) Posting Start Date: November 2, 2026 Job Description: What's the role The Mobility & Lubricants Technology department is dedicated to driving competitive business outcomes for Shell through the delivery of technology programmes in fuels, lubricants, and e-mobility solutions. This diverse and customer-focused team operates globally across our network of Technology Centres, leveraging delivery excellence, external partnerships, and indu\u2026",
-   "salary_min": null,
-   "salary_max": null,
-   "applicants": null,
-   "apply_type": "company-site",
-   "contract_type": "contract",
-   "score": 45,
-   "reasons": [
-    "IT/tech internship",
-    "skills: Networking",
-    "posted today"
-   ],
-   "key": "bce336a0135d",
-   "salary_text": "not listed",
-   "status": "new",
-   "first_seen": "2026-11-03T13:32:24.289636+00:00",
    "notes": ""
   },
   {
@@ -1780,6 +1754,32 @@
    "salary_text": "\u00a365,000",
    "status": "skipped",
    "first_seen": "2026-10-06T22:55:13.223105+00:00",
+   "notes": "auto-hidden: no longer matches filters"
+  },
+  {
+   "source": "adzuna",
+   "source_id": "5951522210",
+   "title": "Technology Internship",
+   "company": "Shell",
+   "location": "London, UK",
+   "url": "https://www.adzuna.co.uk/jobs/details/5951522210?utm_medium=api&utm_source=d11271dd",
+   "posted_at": "2026-11-03T08:20:48+00:00",
+   "description": ", United Kingdom Worker Type: Interns (Fixed Term) (Trainee) Posting Start Date: November 2, 2026 Job Description: What's the role The Mobility & Lubricants Technology department is dedicated to driving competitive business outcomes for Shell through the delivery of technology programmes in fuels, lubricants, and e-mobility solutions. This diverse and customer-focused team operates globally across our network of Technology Centres, leveraging delivery excellence, external partnerships, and indu\u2026",
+   "salary_min": null,
+   "salary_max": null,
+   "applicants": null,
+   "apply_type": "company-site",
+   "contract_type": "contract",
+   "score": 45,
+   "reasons": [
+    "IT/tech internship",
+    "skills: Networking",
+    "posted today"
+   ],
+   "key": "bce336a0135d",
+   "salary_text": "not listed",
+   "status": "skipped",
+   "first_seen": "2026-11-03T13:32:24.289636+00:00",
    "notes": "auto-hidden: no longer matches filters"
   },
   {
