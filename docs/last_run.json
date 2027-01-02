@@ -1,17 +1,17 @@
 {
- "at": "2027-01-01T21:57:55.679282+00:00",
+ "at": "2027-01-02T02:26:25.122272+00:00",
  "sources": [
   "| Reed | \u2705 checked | 334 |",
   "| Adzuna | \u2705 checked | 146 |",
   "| Jooble | \u2705 checked | 350 |",
-  "| Company career pages | \u2705 checked | 707 |"
+  "| Company career pages | \u2705 checked | 705 |"
  ],
- "found": 1537,
+ "found": 1535,
  "kept": 7,
  "new": 0,
  "filtered_out": {
-  "not an internship": 1061,
-  "wrong level or field": 80,
+  "not an internship": 1057,
+  "wrong level or field": 79,
   "not IT or cyber": 37,
   "advert says": 1
  },
@@ -65,9 +65,9 @@
   "workday:gsk.wd5.myworkdayjobs.com/gsk/GSKCareers": 0,
   "radancy:search.jobs.barclays": 15,
   "radancy:jobs.citi.com": 3,
-  "radancy:careers.blackrock.com": 15,
+  "radancy:careers.blackrock.com": 14,
   "radancy:careers.astrazeneca.com": 3,
-  "amazon:amazon": 12
+  "amazon:amazon": 11
  },
  "sample_rejected_titles": [
   " DevOps/High Performance Trading System Engineer | Trading Team",
@@ -77,7 +77,6 @@
   "12 Month - Business Intelligence Intern ",
   "1:1 Pastoral Support Worker",
   "2027 AWS Early Career Talent Commercial Sales Representative (English, Arabic, Hebrew)",
-  "2027 Applied Scientist Internship \u2013 PhD, Amazon University Talent Acquisition",
   "2027 Client and Product Graduate Rotational Program - EMEA London, England 06/30/2026",
   "2027 Client and Product Summer Internship Program - EMEA London, England 06/30/2026",
   "2027 Customer and Digital - Data Science Graduate Programme London",
@@ -87,7 +86,6 @@
   "2027 Off-cycle Internship Program - EMEA",
   "2027 Off-cycle Internship Program - EMEA London, England 06/29/2026",
   "2027 Operations Analyst Degree Apprenticeship Programme London",
-  "2027 Placement Program - EMEA London, England 11/10/2026",
   "2027 Summer Internship - Investment Banking (Global Energy, Power and Utilities Team)",
   "2027 Technology Professional Degree Apprenticeship Programme (London)",
   "ACSU Peer Support Specialist",
@@ -109,6 +107,8 @@
   "Account Director ",
   "Account Director (UK&I)",
   "Account Executive",
-  "Account Executive - New Business"
+  "Account Executive - New Business",
+  "Account Executive, Startups, Activations",
+  "Account Manager"
  ]
 }
